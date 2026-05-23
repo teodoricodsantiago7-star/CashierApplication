@@ -160,9 +160,9 @@
             this.lblAmount.ForeColor = System.Drawing.SystemColors.Control;
             this.lblAmount.Location = new System.Drawing.Point(174, 239);
             this.lblAmount.Name = "lblAmount";
-            this.lblAmount.Size = new System.Drawing.Size(106, 20);
+            this.lblAmount.Size = new System.Drawing.Size(18, 20);
             this.lblAmount.TabIndex = 10;
-            this.lblAmount.Text = "LBLAMOUNT";
+            this.lblAmount.Text = "0";
             // 
             // label7
             // 
@@ -217,9 +217,9 @@
             this.lblChange.ForeColor = System.Drawing.SystemColors.Control;
             this.lblChange.Location = new System.Drawing.Point(175, 305);
             this.lblChange.Name = "lblChange";
-            this.lblChange.Size = new System.Drawing.Size(107, 20);
+            this.lblChange.Size = new System.Drawing.Size(18, 20);
             this.lblChange.TabIndex = 15;
-            this.lblChange.Text = "LBLCHANGE";
+            this.lblChange.Text = "0";
             // 
             // label10
             // 
